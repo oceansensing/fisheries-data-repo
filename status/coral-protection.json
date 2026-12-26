@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "coral-protection",
+ "title": "Deep-sea coral protection areas closed to bottom-tending gear (NOAA Office for Coastal Management, MarineCadastre.gov)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T10:59:44Z",
+ "updated": "2026-12-22T11:07:06Z",
+ "hour": "2022-02-23T14:23:41Z",
+ "modelRun": null,
+ "source": "NOAA Office for Coastal Management, MarineCadastre.gov",
+ "hours": [
+  "2022-02-23T14:23:41Z"
+ ],
+ "files": {
+  "coral-protection.json": {
+   "bytes": 41794,
+   "sha256": "4753cee92e4f0f3a7f61e626bc8c10300249fc8365e71e11af2a91ab5dc5d823"
+  }
+ },
+ "trees": {
+  "land/coral-protection": "0dc1d6613b52"
+ }
+}

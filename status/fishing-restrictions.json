@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "fishing-restrictions",
+ "title": "Bottom-gear and trawl fishing restrictions in U.S. waters, a NOAA compilation (NOAA Fisheries, Office of Habitat Conservation)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T11:00:53Z",
+ "updated": "2026-12-22T11:07:06Z",
+ "hour": "2025-09-26T16:18:41Z",
+ "modelRun": null,
+ "source": "NOAA Fisheries",
+ "hours": [
+  "2025-09-26T16:18:41Z"
+ ],
+ "files": {
+  "fishing-restrictions.json": {
+   "bytes": 1802426,
+   "sha256": "15f79fe7dbc2a2c0f382d6959378c91f7b710a257ec9b7661603df0df61fed92"
+  }
+ },
+ "trees": {
+  "land/fishing-restrictions": "c4039ee2aa06"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "fishery-bodies",
+ "title": "Regional fishery bodies' areas of competence, each body FAO licenses CC BY 4.0, with its citation (FAO)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T10:59:22Z",
+ "updated": "2026-12-22T11:07:06Z",
+ "hour": "2026-12-22T10:59:47Z",
+ "modelRun": null,
+ "source": "FAO",
+ "hours": [
+  "2026-12-22T10:59:47Z"
+ ],
+ "files": {
+  "fishery-bodies.json": {
+   "bytes": 15462474,
+   "sha256": "2ae8c3ab8755b42ffd97b1b825c64af7977a8276e7b932e4089b193599b06895"
+  }
+ },
+ "trees": {
+  "land/fishery-bodies": "0294e6c3cc47"
+ }
+}

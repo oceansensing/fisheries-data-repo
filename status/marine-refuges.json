@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "marine-refuges",
+ "title": "Canada's marine refuges and other effective area-based conservation measures (Fisheries and Oceans Canada, OGL-Canada)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T11:00:55Z",
+ "updated": "2026-12-22T11:07:06Z",
+ "hour": "2026-12-22T11:06:11Z",
+ "modelRun": null,
+ "source": "Fisheries and Oceans Canada",
+ "hours": [
+  "2026-12-22T11:06:11Z"
+ ],
+ "files": {
+  "marine-refuges.json": {
+   "bytes": 839351,
+   "sha256": "2be49b435ba3982229077d604f3e8266fda8f75c8d83bd8190d5ca9da6200722"
+  }
+ },
+ "trees": {
+  "land/marine-refuges": "0a35e4a4a3a1"
+ }
+}

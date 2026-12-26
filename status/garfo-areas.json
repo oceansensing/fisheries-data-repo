@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "garfo-areas",
+ "title": "Greater Atlantic regulated fishing areas: closures, gear, mesh, exemption and management areas (NOAA Fisheries GARFO)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T10:58:53Z",
+ "updated": "2026-12-20T11:11:50Z",
+ "hour": "2026-04-29T17:40:38Z",
+ "modelRun": null,
+ "source": "NOAA Fisheries GARFO",
+ "hours": [
+  "2026-04-29T17:40:38Z"
+ ],
+ "files": {
+  "garfo-areas.json": {
+   "bytes": 35078286,
+   "sha256": "9044015d17e7d2fb17fa9811bd75979addd5fa983b6ca8955bff4fd2a3d52be0"
+  }
+ },
+ "trees": {
+  "land/garfo-areas": "b6bebe8a59ab"
+ }
+}

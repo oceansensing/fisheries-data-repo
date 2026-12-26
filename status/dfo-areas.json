@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "dfo-areas",
+ "title": "Atlantic and Arctic Canada's fisheries management areas, species by species (Fisheries and Oceans Canada, OGL-Canada)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T10:59:58Z",
+ "updated": "2026-12-22T11:07:06Z",
+ "hour": "2026-12-22T11:01:12Z",
+ "modelRun": null,
+ "source": "Fisheries and Oceans Canada",
+ "hours": [
+  "2026-12-22T11:01:12Z"
+ ],
+ "files": {
+  "dfo-areas.json": {
+   "bytes": 25223292,
+   "sha256": "0cde094386c59d7bcd51521bca2124924f42a3f480907143f1c8a5b54dc7d7a9"
+  }
+ },
+ "trees": {
+  "land/dfo-areas": "5161c255333e"
+ }
+}

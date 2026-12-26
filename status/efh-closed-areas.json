@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "efh-closed-areas",
+ "title": "Essential fish habitat areas protected from fishing (NOAA Fisheries, Office of Habitat Conservation)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T11:01:02Z",
+ "updated": "2026-12-22T11:07:06Z",
+ "hour": "2026-01-27T13:16:49Z",
+ "modelRun": null,
+ "source": "NOAA Fisheries",
+ "hours": [
+  "2026-01-27T13:16:49Z"
+ ],
+ "files": {
+  "efh-closed-areas.json": {
+   "bytes": 1666374,
+   "sha256": "9f3e20c0328583745ddcf9b91b7e8fdde940f0e86659a75d7a275f7a4657096e"
+  }
+ },
+ "trees": {
+  "land/efh-closed-areas": "3bb9f3cfa821"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "hapc",
+ "title": "Habitat areas of particular concern (NOAA Fisheries, Office of Habitat Conservation)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T11:01:42Z",
+ "began": "2026-12-26T10:59:48Z",
+ "updated": "2026-12-22T11:07:06Z",
+ "hour": "2026-07-01T20:59:08Z",
+ "modelRun": null,
+ "source": "NOAA Fisheries",
+ "hours": [
+  "2026-07-01T20:59:08Z"
+ ],
+ "files": {
+  "hapc.json": {
+   "bytes": 12457012,
+   "sha256": "4caa55bd185afd3f5432faa4653722b87123b999d4d3cd0e757ea7f701522a3e"
+  }
+ },
+ "trees": {
+  "land/hapc": "df63da4b1691"
+ }
+}
