@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "groundfish-areas",
+ "title": "West Coast groundfish conservation areas: rockfish, yelloweye rockfish and cowcod conservation areas and groundfish exclusion areas (NOAA Fisheries West Coast Region)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T11:03:31Z",
+ "began": "2027-01-02T10:58:59Z",
+ "updated": "2026-12-27T11:14:05Z",
+ "hour": "2026-12-27T10:58:41Z",
+ "modelRun": null,
+ "source": "NOAA Fisheries West Coast Region",
+ "hours": [
+  "2026-12-27T10:58:41Z"
+ ],
+ "files": {
+  "groundfish-areas.json": {
+   "bytes": 1151017,
+   "sha256": "4aa3f78e5d7266d5c60ed55fb3b8a43d9d6b9603377403e12d8495d3097096da"
+  }
+ },
+ "trees": {
+  "land/groundfish-areas": "8647f5e62149"
+ }
+}
